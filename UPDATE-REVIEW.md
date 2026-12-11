@@ -11,3 +11,7 @@ ACS/HEART, AKI (including RAAS inhibitor holding and renal dosing), GI bleeding,
 
 ## Deployment
 Extract ZIP, upload contents at repository root (including hidden .nojekyll), enable GitHub Pages on main/root. Use HTTPS; open online once before testing offline. Existing original-site favorites do not automatically migrate to a different origin. This is an independent preview, not a clinically validated release. Review all doses, local protocols and remaining topics before clinical use. Browser/mobile/offline runtime testing remains required.
+
+
+## 1.1 emergency preview
+Added emergency shortcut and grouped links, AHA/AAP 2025 arrest summary and targeted adult arrest corrections. Added review index for all 11 uploaded educational references. No full guideline integration or new standalone clinical cases yet. Existing 217 entries retained; all other clinical content unchanged. No source PDFs redistributed. Runtime and clinician validation pending.
